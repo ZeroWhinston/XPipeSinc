@@ -21,7 +21,7 @@ You can sync with this repository in all XPipe application instances the same wa
 - [**Латвия**](stores/84d28c3d-68cf-4ef7-b005-5ab4fd8649fe)
 - [**Латвия (Копия)**](stores/82d1ddee-bbf0-46f3-b663-cc9fec599c77)
 - [**Москва**](stores/873f3f9f-0509-43b5-abbf-5c7fbc523fc6)
-- [**Москва еще один**](stores/abd4aa08-ef88-46c9-bd45-aa9cf1b7e924)
+- [**Москва (Прокси)**](stores/abd4aa08-ef88-46c9-bd45-aa9cf1b7e924)
 - [**Москва Сайт**](stores/dbbd44f0-6401-4b25-8d92-7cea916df237)
 - [**Польша**](stores/9a671c72-b65e-4e82-8e8a-a808b06c88ef)
 - [**Санкт-Петербург**](stores/08b760e5-f23e-4096-ab68-da4b11827213)
