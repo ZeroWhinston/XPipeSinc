@@ -29,6 +29,7 @@ You can sync with this repository in all XPipe application instances the same wa
 
 **All connections / RDP Работа**
 
+- [**ast**](stores/4c64abf7-5036-4b61-a2ed-0fe99c30f7f5)
 - [**it-1cserver01**](stores/72760720-1c86-48e8-aab3-7e6a8cdbda4c)
 - [**TRM-SRV**](stores/13a40cba-16cc-4b46-93b0-db23da2fbff7)
 - [**Мегаклимат**](stores/c0f995bb-4cab-4b34-a0ab-8dc3127edd4c)
